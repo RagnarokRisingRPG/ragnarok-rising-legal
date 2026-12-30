@@ -3,3 +3,5 @@
 - [Privacy Policy](privacy)
 - [Terms of Use](terms)
 - [Delete your account](delete-account)
+
+Last updated: December 30, 2026
