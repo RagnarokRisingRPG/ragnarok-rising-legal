@@ -4,4 +4,4 @@
 - [Terms of Use](terms)
 - [Delete your account](delete-account)
 
-Last updated: December 30, 2026
+Last updated: December 31, 2026
